@@ -1,6 +1,8 @@
 {
-  "name": "Bobby's Tyres Promo Campaign",
-  "description": "Marketing deliverables including radio ad script, social media post, and directory listing.",
+  "name": "Noah's Radio For The Road",
+  "description": "Promo campaign and copywriting deliverables for Flagstaff Foundational Sounds.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
