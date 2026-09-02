@@ -1,0 +1,6 @@
+{
+  "name": "Bobby's Tyres Promo Campaign",
+  "description": "Marketing deliverables including radio ad script, social media post, and directory listing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
